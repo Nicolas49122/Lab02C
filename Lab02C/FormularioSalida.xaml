@@ -1,0 +1,64 @@
+﻿<Window x:Class="Lab02C.FormularioSalida"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:Lab02C"
+        mc:Ignorable="d"
+        Title="FormularioSalida" Height="450" Width="800">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto"/>
+            <ColumnDefinition Width="*"/>
+        </Grid.ColumnDefinitions>
+
+        <Label Content="Registro de Salida" 
+               Grid.Row="0" Grid.Column="0" Grid.ColumnSpan="2"
+               HorizontalAlignment="Center" FontSize="18" FontWeight="Bold" Margin="0,0,0,20"/>
+
+        <Label Content="Tipo Documento:" Grid.Row="1" Grid.Column="0" Margin="0,5"/>
+        <ComboBox x:Name="cmbTipoDocumento" Grid.Row="1" Grid.Column="1" Margin="5" Height="25"/>
+
+        <Label Content="Número Documento:" Grid.Row="2" Grid.Column="0" Margin="0,5"/>
+        <TextBox x:Name="txtNumeroDocumento" Grid.Row="2" Grid.Column="1" Margin="5" Height="25"/>
+
+        <Label Content="Peso:" Grid.Row="3" Grid.Column="0" Margin="0,5"/>
+        <TextBox x:Name="txtPeso" Grid.Row="3" Grid.Column="1" Margin="5" Height="25"/>
+
+        <Label Content="Tipo Auto:" Grid.Row="4" Grid.Column="0" Margin="0,5"/>
+        <ComboBox x:Name="cmbTipoAuto" Grid.Row="4" Grid.Column="1" Margin="5" Height="25"/>
+
+        <Label Content="Nombre Transportista:" Grid.Row="5" Grid.Column="0" Margin="0,5"/>
+        <TextBox x:Name="txtNombreTransportista" Grid.Row="5" Grid.Column="1" Margin="5" Height="25"/>
+
+        <Label Content="Fecha:" Grid.Row="6" Grid.Column="0" Margin="0,5"/>
+        <DatePicker x:Name="dpFecha" Grid.Row="6" Grid.Column="1" Margin="5" Height="25"/>
+
+        <Label Content="Hora:" Grid.Row="7" Grid.Column="0" Margin="0,5"/>
+        <TextBox x:Name="txtHora" Grid.Row="7" Grid.Column="1" Margin="5" Height="25"/>
+
+        <Label Content="Peso de Ingreso:" Grid.Row="8" Grid.Column="0" Margin="0,5"/>
+        <TextBox x:Name="txtPesoIngreso" Grid.Row="8" Grid.Column="1" Margin="5" Height="25"/>
+
+        <Label Content="Peso de Salida:" Grid.Row="9" Grid.Column="0" Margin="0,5"/>
+        <TextBox x:Name="txtPesoSalida" Grid.Row="9" Grid.Column="1" Margin="5" Height="25"/>
+
+        <StackPanel Grid.Row="10" Grid.Column="0" Grid.ColumnSpan="2" Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,20">
+            <Button x:Name="btnGuardar" Content="Guardar" Width="100" Height="30" Margin="10" Click="btnGuardar_Click"/>
+            <Button x:Name="btnCancelar" Content="Cancelar" Width="100" Height="30" Margin="10" Click="btnCancelar_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
